@@ -1,0 +1,2 @@
+pour le calcul de similarité entre des phrases : 
+parcourir la phrase comme une chaine de caracteres a chak espace un new word et on calcul le score(distance) de chak mot et on fait la somme divisé par le nbr des mots !! 
